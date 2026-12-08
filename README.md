@@ -7,7 +7,8 @@ Students find opportunities on many websites, groups and messages, and track dea
 
 ## User Roles
 - **Student:** register and log in, browse and filter opportunities, view details, apply, track application status
-- **Admin:** log in, create, edit and delete opportunities, review applicants, update application status
+- **Admin:** log in, create, edit and delete opportunities, review 
+applicants, update application status
 
 ## Core Workflow
 Admin publishes an opportunity → Student finds it → Student applies → Student tracks the application.
@@ -55,3 +56,21 @@ All files are in [`docs/week-2/`](docs/week-2/):
 
 ## Author
 S. Archita Achary, AETHER Cohort 03
+## Current Progress
+
+| Feature | Status |
+|---|---|
+| Project setup | Completed |
+| Login and Register pages | Completed |
+| Student Dashboard | Completed |
+| Student Profile | Completed |
+| Job Listings | Completed |
+| Opportunity Details page | In Progress |
+| My Applications | In Progress |
+| Backend API | In Progress |
+| Database Integration | Pending |
+
+## Author
+
+S. Archita Achary
+AETHER Cohort 03
