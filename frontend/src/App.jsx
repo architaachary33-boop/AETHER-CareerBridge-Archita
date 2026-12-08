@@ -4,7 +4,7 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import StudentDashboard from './pages/StudentDashboard';
 import Profile from './pages/Profile';
-import Jobs from './pages/Jobs';
+import Jobs from './pages/jobs';
 import OpportunityDetails from './pages/OpportunityDetails';
 import MyApplications from './pages/MyApplications';
 function App() {
